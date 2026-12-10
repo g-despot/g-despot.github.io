@@ -4,6 +4,7 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 
 const siteUrl = 'https://g-despot.github.io';
+const googleTagId = 'GTM-TLMHL4QH';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -35,6 +36,21 @@ const config = {
   },
 
   headTags: [
+    // Google tag, as given by the Google tag setup screen. Keep it first in <head>.
+    {
+      tagName: 'script',
+      attributes: {
+        async: 'async',
+        src: `https://www.googletagmanager.com/gtm.js?id=${googleTagId}`,
+      },
+    },
+    {
+      tagName: 'script',
+      attributes: {},
+      innerHTML: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+    },
     {
       tagName: 'link',
       attributes: {
