@@ -34,8 +34,61 @@
   text-decoration: none;
 }
 
-/* Inline table of contents, shown only on narrow screens where the right rail
-   is hidden — restores the mobile in-page navigation. */
+/* Post pages: the rail stays in view, the TOC takes the space it needs and
+   scrolls by itself when the window is too short for all of it. */
+.postRail {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 1rem);
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - var(--ifm-navbar-height) - 2rem);
+}
+
+.toc {
+  display: flex;
+  min-height: 0;
+}
+
+/* The rail is sticky, so the upstream TOC must not be. */
+.toc :global(.thin-scrollbar) {
+  position: static;
+  flex: 1;
+  max-height: none;
+}
+
+.recentSmall {
+  flex-shrink: 0;
+  margin: 1.25rem 0 0;
+}
+
+.recentSmall .recentTitle {
+  font-size: 0.68rem;
+  margin-bottom: 0.5rem;
+}
+
+.recentSmall .recentList li {
+  margin-bottom: 0.4rem;
+}
+
+.recentSmall .recentLink {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
+.recentSmall .recentLink:hover {
+  color: var(--ifm-color-primary);
+}
+
+/* On a very short window the TOC gets all of the rail. */
+@media (max-height: 560px) {
+  .toc + .recentSmall {
+    display: none;
+  }
+}
+
+/* Table of contents above the article, shown only on narrow screens where the
+   right rail is hidden. */
 .mobileToc {
   display: none;
 }
@@ -50,10 +103,22 @@
     padding-bottom: 1rem;
     border-bottom: 1px solid var(--ifm-color-emphasis-200);
   }
-  /* The upstream TOC (also carries the global .thin-scrollbar class) is sticky
-     for the desktop rail; neutralize that when rendered inline on mobile. */
+  .mobileToc summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+  /* Upstream hides the TOC (also the global .thin-scrollbar) at this width and
+     makes it sticky. Both are undone here. */
   .mobileToc :global(.thin-scrollbar) {
+    display: block;
     position: static;
     max-height: none;
+    margin-top: 0.75rem;
+  }
+}
+
+@media print {
+  .mobileToc {
+    display: none;
   }
 }
