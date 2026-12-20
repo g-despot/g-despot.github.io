@@ -89,19 +89,21 @@ function HomeIntro() {
 
 function BlogListPageMetadata(props) {
   const {metadata} = props;
-  const {blogDescription, blogTitle, permalink} = metadata;
+  const {blogDescription, blogTitle, permalink, page} = metadata;
   const isBlogOnlyMode = permalink === '/';
   const description = isBlogOnlyMode
     ? 'Ivan Despot — developer experience & DevRel engineer. Notes on vector search & RAG, AI application engineering, developer relations, and technical writing.'
     : blogDescription;
+  // Later list pages get the page number so their titles are distinct.
+  const title = page > 1 ? `${blogTitle}, page ${page}` : blogTitle;
   return (
     <>
       <PageMetadata description={description} />
       {/* PageMetadata would append "| {siteTitle}" and stutter: "In Depth, by
           Ivan Despot | In Depth". The blog title already names the site. */}
       <Head>
-        <title>{blogTitle}</title>
-        <meta property="og:title" content={blogTitle} />
+        <title>{title}</title>
+        <meta property="og:title" content={title} />
       </Head>
       <SearchMetadata tag="blog_posts_list" />
     </>
