@@ -7,8 +7,8 @@
  */
 import React from 'react';
 import clsx from 'clsx';
+import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {
   PageMetadata,
   HtmlClassNameProvider,
@@ -89,22 +89,20 @@ function HomeIntro() {
 
 function BlogListPageMetadata(props) {
   const {metadata} = props;
-  const {
-    siteConfig: {title: siteTitle},
-  } = useDocusaurusContext();
   const {blogDescription, blogTitle, permalink} = metadata;
   const isBlogOnlyMode = permalink === '/';
-  // PageMetadata appends "| {siteTitle}", so a role-first homepage title avoids
-  // the stuttered "Ivan Despot | Ivan Despot".
-  const title = isBlogOnlyMode
-    ? 'Developer Experience & DevRel Engineer'
-    : blogTitle;
   const description = isBlogOnlyMode
     ? 'Ivan Despot — developer experience & DevRel engineer. Notes on vector search & RAG, AI application engineering, developer relations, and technical writing.'
     : blogDescription;
   return (
     <>
-      <PageMetadata title={title} description={description} />
+      <PageMetadata description={description} />
+      {/* PageMetadata would append "| {siteTitle}" and stutter: "In Depth, by
+          Ivan Despot | In Depth". The blog title already names the site. */}
+      <Head>
+        <title>{blogTitle}</title>
+        <meta property="og:title" content={blogTitle} />
+      </Head>
       <SearchMetadata tag="blog_posts_list" />
     </>
   );
