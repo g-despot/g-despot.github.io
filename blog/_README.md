@@ -55,7 +55,7 @@ This is a repost. [Read the original →](https://weaviate.io/blog/the-original-
 Full text or a summary + link back to the original...
 ```
 
-See `2026-05-20-visualizing-a-social-network.md` for a working example.
+See `2026-05-20-visualizing-a-social-network/index.md` for a working example.
 
 > If you end up with many reposts, swizzle `BlogPostItem` to read a
 > `canonical:` front-matter field instead of adding the `<Head>` tag by hand.
