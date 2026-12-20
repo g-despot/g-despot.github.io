@@ -4,9 +4,12 @@ title: "Securing enterprise AI with Weaviate"
 authors: [ivan, dirk]
 tags: [ai-engineering, vector-search]
 description: Taking a vector database from a bare API key to compliance-ready security — OIDC, RBAC, multi-tenant isolation, and audit logging. Originally published on Weaviate.
+image: ./figures/hero.png
 ---
 
 import Head from '@docusaurus/Head';
+
+![The title Securing enterprise AI beside a drawing of an API key inside four nested layers named sign-in, roles, tenants and audit log.](figures/hero.png)
 
 :::note Originally published on the Weaviate blog
 [Read the original on Weaviate →](https://weaviate.io/blog/weaviate-security-enterprise)

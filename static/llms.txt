@@ -1,4 +1,4 @@
-# Ivan Despot
+# In Depth, by Ivan Despot
 
 > Developer Experience Engineer at Weaviate. I make products easy to adopt from day one — client SDKs across multiple languages, the docs and tooling developers actually use, and the feedback loop between developers and engineering. I write about vector search & RAG, AI application engineering, developer relations, and technical writing.
 

@@ -4,9 +4,12 @@ title: "Import & vectorize data with Weaviate at scale"
 authors: [ivan, tommy]
 tags: [vector-search, data-engineering]
 description: Server-side batching, deterministic UUIDs, and multimodal ingestion — the patterns that keep large-scale data import into a vector database from falling over. Originally published on Weaviate.
+image: ./figures/hero.png
 ---
 
 import Head from '@docusaurus/Head';
+
+![The title Data import at scale beside a drawing of three batches of objects flowing into a store that keeps them as vectors.](figures/hero.png)
 
 :::note Originally published on the Weaviate blog
 [Read the original on Weaviate →](https://weaviate.io/blog/data-import-best-practices)

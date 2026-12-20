@@ -1,6 +1,6 @@
 # g-despot.github.io
 
-Personal site of Ivan Despot — a blog (homepage) plus a single resume page,
+In Depth, the personal site of Ivan Despot — a blog (homepage) plus a single resume page,
 built with [Docusaurus](https://docusaurus.io/).
 
 ## Structure

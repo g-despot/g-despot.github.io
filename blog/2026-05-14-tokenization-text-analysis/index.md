@@ -4,9 +4,12 @@ title: "Text analysis for hybrid search: tokenization, stopwords & accent foldin
 authors: [ivan, andre]
 tags: [vector-search]
 description: Why tokenization quietly decides how well BM25 keyword scoring works in hybrid search — and how to test analyzer settings without reindexing. Originally published on Weaviate.
+image: ./figures/hero.png
 ---
 
 import Head from '@docusaurus/Head';
+
+![The title Text analysis beside a drawing of a sentence split into four tokens, where two stopwords are dropped and an accent is folded before the keyword index.](figures/hero.png)
 
 :::note Originally published on the Weaviate blog
 [Read the original on Weaviate →](https://weaviate.io/blog/tokenization-text-analysis-weaviate)

@@ -4,7 +4,10 @@ title: "Documentation-driven development: write the docs before you ship"
 authors: [ivan]
 tags: [technical-writing, devrel]
 description: Writing the documentation before the feature ships turns docs from an afterthought into a design tool — and keeps your examples honest.
+image: ./figures/hero.png
 ---
+
+![The title Docs-driven development beside a drawing of a docs page, numbered one, whose example leads to a code block, numbered two.](figures/hero.png)
 
 Most teams treat documentation as the last mile: the feature ships, and then someone writes it up. By the time the docs get written, the API surface is frozen, the rough edges are baked in, and the person writing the docs is the least equipped to change any of it.
 

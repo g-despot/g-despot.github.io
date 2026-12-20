@@ -4,9 +4,12 @@ title: "Weaviate authentication & authorization: a complete security guide"
 authors: [ivan, dirk]
 tags: [vector-search]
 description: The difference between proving who you are and controlling what you can do — API keys, OIDC, and role-based access control in Weaviate. Originally published on Weaviate.
+image: ./figures/hero.png
 ---
 
 import Head from '@docusaurus/Head';
+
+![The title Authn and authz beside a drawing of a person and a key passing a gate, followed by a list of allowed and denied actions.](figures/hero.png)
 
 :::note Originally published on the Weaviate blog
 [Read the original on Weaviate →](https://weaviate.io/blog/weaviate-security-authn-authz)

@@ -4,9 +4,12 @@ title: "Build a coding assistant with Weaviate MCP: RAG over code & docs"
 authors: [ivan]
 tags: [ai-engineering, vector-search]
 description: Using Weaviate's built-in MCP server to do retrieval-augmented generation over your codebase and docs, wired into Claude Code, Cursor, and VS Code. Originally published on Weaviate.
+image: ./figures/hero.png
 ---
 
 import Head from '@docusaurus/Head';
+
+![The title A coding assistant beside a drawing of an editor that asks a question and gets results from code and docs through MCP.](figures/hero.png)
 
 :::note Originally published on the Weaviate blog
 [Read the original on Weaviate →](https://weaviate.io/blog/coding-assistant-weaviate-mcp)

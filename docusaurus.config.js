@@ -8,7 +8,7 @@ const googleTagId = 'GTM-TLMHL4QH';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Ivan Despot',
+  title: 'In Depth',
   tagline:
     'Developer experience engineer writing about vector search, AI application engineering, DevRel, and data infrastructure.',
   favicon: 'img/favicon.svg',
@@ -79,7 +79,7 @@ gtag('js', new Date());`,
             '@type': 'WebSite',
             '@id': `${siteUrl}/#website`,
             url: `${siteUrl}/`,
-            name: 'Ivan Despot',
+            name: 'In Depth',
             description:
               'Blog and resume of Ivan Despot — developer experience & DevRel engineer.',
             publisher: {'@id': `${siteUrl}/#person`},
@@ -153,7 +153,7 @@ gtag('js', new Date());`,
         // The blog is the homepage, served at the site root.
         blog: {
           routeBasePath: '/',
-          blogTitle: 'Ivan Despot — Blog',
+          blogTitle: 'In Depth, by Ivan Despot',
           blogDescription:
             'Notes on vector search & RAG, AI application engineering, developer relations, and data infrastructure.',
           blogSidebarTitle: 'Recent posts',
@@ -162,7 +162,7 @@ gtag('js', new Date());`,
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
-            title: 'Ivan Despot — Blog',
+            title: 'In Depth, by Ivan Despot',
             description:
               'Notes on vector search & RAG, AI application engineering, developer relations, and data infrastructure.',
             copyright: `Copyright © ${new Date().getFullYear()} Ivan Despot.`,
@@ -202,15 +202,16 @@ gtag('js', new Date());`,
           content:
             'Ivan Despot, developer experience engineer, developer relations, technical writer, solutions engineer, vector search, RAG, AI engineering, MCP, Weaviate',
         },
+        {property: 'og:site_name', content: 'In Depth'},
         {name: 'twitter:card', content: 'summary_large_image'},
         {name: 'twitter:creator', content: '@ivan_g_despot'},
         {name: 'twitter:site', content: '@ivan_g_despot'},
       ],
       navbar: {
-        title: 'Ivan Despot',
+        title: 'In Depth',
+        logo: {alt: '', src: 'img/favicon.svg', width: 28, height: 28},
         items: [
           {to: '/', label: 'Blog', position: 'left'},
-          {to: '/resume', label: 'Resume', position: 'left'},
           {
             href: 'https://github.com/g-despot',
             label: 'GitHub',
