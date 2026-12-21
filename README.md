@@ -7,7 +7,7 @@ built with [Docusaurus](https://docusaurus.io/).
 
 | Path | What it is | Source |
 | --- | --- | --- |
-| `/` | Blog homepage | `blog/*.md` |
+| `/` | Blog homepage | `blog/<date>-<slug>/index.md` |
 | `/resume` | Single resume page | `src/pages/resume/` |
 | `/tags` | Content-pillar tag pages | `blog/tags.yml` |
 | `_archive/` | Old detailed docs, kept out of the build | — |
@@ -23,7 +23,8 @@ npm run serve      # preview the production build locally
 
 ## Write a post
 
-Add a Markdown file to `blog/` — see [`blog/_README.md`](blog/_README.md) for the
+Add a folder to `blog/` named `<date>-<slug>`, with the post as `index.md` and its
+hero as `figures/hero.png`. See [`blog/_README.md`](blog/_README.md) for the
 front-matter conventions and the canonical-repost pattern.
 
 ## Deploy
